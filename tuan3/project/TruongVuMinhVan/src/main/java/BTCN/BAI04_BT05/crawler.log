@@ -1,0 +1,50 @@
+[2025-11-24 17:29:11] === BAT DAU CRAWL LUC: 2025-11-24 17:29:11 ===
+[2025-11-24 17:29:11] Do sau: 2 | Gioi han URL: 50
+[2025-11-24 17:29:11] 
+[2025-11-24 17:29:11] So luong URL goc: 3
+[2025-11-24 17:29:11] 
+[2025-11-24 17:29:11] (1) [Do sau 0] https://example.com
+[2025-11-24 17:29:12]   -> IP: 23.192.228.80 | Kich thuoc: 513 | Thoi gian: 848ms
+[2025-11-24 17:29:12]   -> Tim thay 1 lien ket
+[2025-11-24 17:29:12]   (2) [Do sau 1] https://iana.org/domains/example
+[2025-11-24 17:29:13]     -> IP: 192.0.43.8 | Kich thuoc: 248 | Thoi gian: 1161ms
+[2025-11-24 17:29:13]     -> Tim thay 1 lien ket
+[2025-11-24 17:29:13]     (3) [Do sau 2] http://www.iana.org/help/example-domains
+[2025-11-24 17:29:13]       -> IP: 192.0.33.8 | Kich thuoc: 4700 | Thoi gian: 405ms
+[2025-11-24 17:29:13] (4) [Do sau 0] https://en.wikipedia.org/wiki/Main_Page
+[2025-11-24 17:29:14]   -> IP: 103.102.166.224 | Kich thuoc: 225658 | Thoi gian: 410ms
+[2025-11-24 17:29:14]   -> Tim thay 667 lien ket
+[2025-11-24 17:29:14]   (5) [Do sau 1] https://en.wikipedia.org/wiki/Main_Page#bodyContent
+[2025-11-24 17:29:14]     -> IP: 103.102.166.224 | Kich thuoc: 225658 | Thoi gian: 90ms
+[2025-11-24 17:29:14]     -> Tim thay 666 lien ket
+[2025-11-24 17:29:14]     (6) [Do sau 2] https://en.wikipedia.org/wiki/Wikipedia:Contents
+[2025-11-24 17:29:14]       -> IP: 103.102.166.224 | Kich thuoc: 136737 | Thoi gian: 71ms
+[2025-11-24 17:29:14]     (7) [Do sau 2] https://en.wikipedia.org/wiki/Portal:Current_events
+[2025-11-24 17:29:14]       -> IP: 103.102.166.224 | Kich thuoc: 319618 | Thoi gian: 95ms
+[2025-11-24 17:29:14]     (8) [Do sau 2] https://en.wikipedia.org/wiki/Special:Random
+[2025-11-24 17:29:15]       -> IP: 103.102.166.224 | Kich thuoc: 83857 | Thoi gian: 1280ms
+[2025-11-24 17:29:15]     (9) [Do sau 2] https://en.wikipedia.org/wiki/Wikipedia:About
+[2025-11-24 17:29:16]       -> IP: 103.102.166.224 | Kich thuoc: 148147 | Thoi gian: 132ms
+[2025-11-24 17:29:16]     (10) [Do sau 2] https://en.wikipedia.org/wiki/Wikipedia:Contact_us
+[2025-11-24 17:29:16]       -> IP: 103.102.166.224 | Kich thuoc: 86529 | Thoi gian: 65ms
+[2025-11-24 17:29:16] (11) [Do sau 0] https://news.ycombinator.com
+[2025-11-24 17:29:17]   -> IP: 209.216.230.207 | Kich thuoc: 34263 | Thoi gian: 1046ms
+[2025-11-24 17:29:17]   -> Tim thay 223 lien ket
+[2025-11-24 17:29:17]   (12) [Do sau 1] https://news.ycombinator.com/news
+[2025-11-24 17:29:17]     -> IP: 209.216.230.207 | Kich thuoc: 34263 | Thoi gian: 384ms
+[2025-11-24 17:29:17]     -> Tim thay 222 lien ket
+[2025-11-24 17:29:17]     (13) [Do sau 2] https://news.ycombinator.com/newest
+[2025-11-24 17:29:17]       -> IP: 209.216.230.207 | Kich thuoc: 41406 | Thoi gian: 385ms
+[2025-11-24 17:29:17]     (14) [Do sau 2] https://news.ycombinator.com/front
+[2025-11-24 17:29:18]       -> IP: 209.216.230.207 | Kich thuoc: 34344 | Thoi gian: 194ms
+[2025-11-24 17:29:18]     (15) [Do sau 2] https://news.ycombinator.com/newcomments
+[2025-11-24 17:29:18]       -> IP: 209.216.230.207 | Kich thuoc: 41105 | Thoi gian: 389ms
+[2025-11-24 17:29:18]     (16) [Do sau 2] https://news.ycombinator.com/ask
+[2025-11-24 17:29:18]       -> IP: 209.216.230.207 | Kich thuoc: 27534 | Thoi gian: 197ms
+[2025-11-24 17:29:18]     (17) [Do sau 2] https://news.ycombinator.com/show
+[2025-11-24 17:29:18]       -> IP: 209.216.230.207 | Kich thuoc: 33632 | Thoi gian: 194ms
+[2025-11-24 17:29:18] 
+[2025-11-24 17:29:18] === THONG KE CUOI CUNG ===
+[2025-11-24 17:29:18] Tong so URL da thu thap: 17
+[2025-11-24 17:29:18] Tong so URL doc nhat: 17
+[2025-11-24 17:29:18] === KET THUC CRAWL LUC: 2025-11-24 17:29:18 ===

@@ -1,0 +1,41 @@
+=== PHAN TICH TRANG WEB VA TU KHOA ===
+Thoi gian bat dau: 2025-11-24 10:52:34
+====================================================================================================
+
+STT: 1
+URL: https://www.youtube.com
+Tu khoa: video
+So lan xuat hien: 506
+Thoi gian tai trang: 1566 ms
+Trang thai: THANH CONG
+Muc do quan trong: RAT CAO [DA GHI VAO LOG]
+----------------------------------------------------------------------------------------------------
+
+STT: 2
+URL: https://dantri.com.vn
+Tu khoa: bao
+So lan xuat hien: 113
+Thoi gian tai trang: 568 ms
+Trang thai: THANH CONG
+Muc do quan trong: RAT CAO [DA GHI VAO LOG]
+----------------------------------------------------------------------------------------------------
+
+STT: 3
+URL: https://www.w3schools.com/js/
+Tu khoa: javascript
+So lan xuat hien: 122
+Thoi gian tai trang: 1166 ms
+Trang thai: THANH CONG
+Muc do quan trong: RAT CAO [DA GHI VAO LOG]
+----------------------------------------------------------------------------------------------------
+
+====================================================================================================
+THONG KE TONG KET:
+Tong so trang web: 3
+Phan tich thanh cong: 3
+Phan tich that bai: 0
+Trang web quan trong (>5 lan): 3
+Tong thoi gian tai: 3300 ms
+Thoi gian tai trung binh: 1100,00 ms
+Ty le thanh cong: 100,00%
+Thoi gian ket thuc: 2025-11-24 10:52:38

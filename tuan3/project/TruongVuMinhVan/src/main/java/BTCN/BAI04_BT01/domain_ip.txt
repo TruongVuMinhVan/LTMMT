@@ -1,0 +1,6 @@
+google.com | 142.250.71.174 | Thoi gian: 346ms
+facebook.com | 57.144.150.1 | Thoi gian: 131ms
+hanoiweb.com.vn | 103.75.185.17 | Thoi gian: 141ms
+tracuutenmien.gov.vn | 203.119.73.34 | Thoi gian: 154ms
+invalid-domain-xyz123456789.com | FAILED | Khong tim thay ten mien hoac khong the ket noi
+test-error-xyz123456789.com | FAILED | Khong tim thay ten mien hoac khong the ket noi

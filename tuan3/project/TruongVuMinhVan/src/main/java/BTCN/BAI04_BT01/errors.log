@@ -1,0 +1,12 @@
+[2025-11-24 09:34:49] === Bat dau kiem tra luc: 2025-11-24 09:34:49 ===
+[2025-11-24 09:34:50] invalid-domain-xyz123456789.com | Khong tim thay ten mien hoac khong the ket noi | Exception: Domain co the khong ton tai (DNS hijacking suspected)
+[2025-11-24 09:34:50] test-error-xyz123456789.com | Khong tim thay ten mien hoac khong the ket noi | Exception: Domain co the khong ton tai (DNS hijacking suspected)
+[2025-11-24 09:34:50] === Ket thuc kiem tra luc: 2025-11-24 09:34:50 ===
+[2025-11-24 09:34:50] Tong so: 6 | Thanh cong: 4 | That bai: 2
+[2025-11-24 09:34:50] 
+[2025-11-24 10:46:36] === Bat dau kiem tra luc: 2025-11-24 10:46:36 ===
+[2025-11-24 10:46:37] invalid-domain-xyz123456789.com | Khong tim thay ten mien hoac khong the ket noi | Exception: Domain co the khong ton tai (DNS hijacking suspected)
+[2025-11-24 10:46:38] test-error-xyz123456789.com | Khong tim thay ten mien hoac khong the ket noi | Exception: Domain co the khong ton tai (DNS hijacking suspected)
+[2025-11-24 10:46:38] === Ket thuc kiem tra luc: 2025-11-24 10:46:38 ===
+[2025-11-24 10:46:38] Tong so: 6 | Thanh cong: 4 | That bai: 2
+[2025-11-24 10:46:38] 

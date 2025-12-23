@@ -1,0 +1,7 @@
+google.com
+facebook.com
+hanoiweb.com.vn
+tracuutenmien.gov.vn
+
+invalid-domain-xyz123456789.com
+test-error-xyz123456789.com

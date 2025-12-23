@@ -1,0 +1,23 @@
+=== BANG GHI DIA CHI IP CUA CAC URL ===
+Thoi gian: 2025-11-24 17:29:11
+====================================================================================================
+
+1. https://example.com | IP: 23.192.228.80
+2. https://iana.org/domains/example | IP: 192.0.43.8
+3. http://www.iana.org/help/example-domains | IP: 192.0.33.8
+4. https://en.wikipedia.org/wiki/Main_Page | IP: 103.102.166.224
+5. https://en.wikipedia.org/wiki/Main_Page#bodyContent | IP: 103.102.166.224
+6. https://en.wikipedia.org/wiki/Wikipedia:Contents | IP: 103.102.166.224
+7. https://en.wikipedia.org/wiki/Portal:Current_events | IP: 103.102.166.224
+8. https://en.wikipedia.org/wiki/Special:Random | IP: 103.102.166.224
+9. https://en.wikipedia.org/wiki/Wikipedia:About | IP: 103.102.166.224
+10. https://en.wikipedia.org/wiki/Wikipedia:Contact_us | IP: 103.102.166.224
+11. https://news.ycombinator.com | IP: 209.216.230.207
+12. https://news.ycombinator.com/news | IP: 209.216.230.207
+13. https://news.ycombinator.com/newest | IP: 209.216.230.207
+14. https://news.ycombinator.com/front | IP: 209.216.230.207
+15. https://news.ycombinator.com/newcomments | IP: 209.216.230.207
+16. https://news.ycombinator.com/ask | IP: 209.216.230.207
+17. https://news.ycombinator.com/show | IP: 209.216.230.207
+====================================================================================================
+TONG SO URL: 17

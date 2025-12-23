@@ -1,0 +1,35 @@
+=== THONG TIN URL VA DIA CHI IP ===
+Thoi gian: 2025-11-24 09:55:41
+================================================================================
+
+URL: https://www.wikipedia.org
+Host: www.wikipedia.org
+Dia chi IP: 103.102.166.224
+So ky tu: 110.466
+Thoi gian xu ly: 914 ms
+Trang thai: THANH CONG
+--------------------------------------------------------------------------------
+
+URL: https://www.github.com
+Host: www.github.com
+Dia chi IP: 20.205.243.166
+So ky tu: 555.381
+Thoi gian xu ly: 1171 ms
+Trang thai: THANH CONG
+--------------------------------------------------------------------------------
+
+URL: https://google.com
+Host: google.com
+Dia chi IP: 142.250.199.238
+So ky tu: 55.999
+Thoi gian xu ly: 890 ms
+Trang thai: THANH CONG
+--------------------------------------------------------------------------------
+
+================================================================================
+THONG KE TONG KET:
+Tong so URL: 3
+Thanh cong: 3
+That bai: 0
+Ty le thanh cong: 100,00%
+Thoi gian hoan tat: 2025-11-24 09:55:44

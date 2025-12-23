@@ -1,0 +1,2 @@
+gửi file cho tôi lưu
+đường dẫn: D:\STUDY\LTMMT\tuan3-p2\project\BAI05\src\main\java\bai05\BAI05_BT06\file_test.txt

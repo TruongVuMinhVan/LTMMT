@@ -1,0 +1,3 @@
+sửa đổi đường dẫn trong file SimpleWebServer trỏ tới resources/index.html
+dòng 133:
+private static final String HTML_FILE_PATH = "<đường dẫn>/index.html";

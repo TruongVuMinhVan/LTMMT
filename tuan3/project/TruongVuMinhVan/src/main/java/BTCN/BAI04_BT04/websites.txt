@@ -1,0 +1,3 @@
+https://www.youtube.com|video
+https://dantri.com.vn|bao
+https://www.w3schools.com/js/|javascript
